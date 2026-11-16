@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚀 NiAne
+# 🚀 Niane
 
 ### Sua central de produtividade, organização e evolução pessoal.
 
@@ -18,7 +18,7 @@
 
 ## 📌 Sobre o projeto
 
-O **NiAne** é uma plataforma web de produtividade desenvolvida com o objetivo de centralizar, em um único lugar, as ferramentas essenciais para organização pessoal, estudos e gerenciamento de rotina.
+O **Niane** é uma plataforma web de produtividade desenvolvida com o objetivo de centralizar, em um único lugar, as ferramentas essenciais para organização pessoal, estudos e gerenciamento de rotina.
 
 A ideia nasceu da necessidade de reunir, em um único ambiente, recursos que ajudem o usuário a:
 
@@ -252,13 +252,13 @@ O NiAne tem como propósito auxiliar usuários que desejam melhorar sua organiza
 **Em desenvolvimento**
 - [x] Integração inicial com Supabase Auth
 - [x] Cadastro e login de usuários
-- [ ] Banco de dados
+- [x] Banco de dados
 - [ ] Dashboard dinâmico
 - [x] Sistema local de notas
-- [ ] Estatísticas de produtividade
+- [x] Estatísticas de produtividade
 
 **Futuro**
-- [ ] Modo escuro
+- [x] Modo escuro
 - [ ] Aplicação mobile
 - [ ] Sistema de metas
 - [ ] Deploy online
@@ -270,9 +270,9 @@ O NiAne tem como propósito auxiliar usuários que desejam melhorar sua organiza
 Projeto desenvolvido por:
 
 - [Nicolas Henrique dos Santos de Lima](https://github.com/ArgussNik)
-- Alexandre Eitel Ladari
-- Nicolai Aleksandr Zilse
-- Evellen Hadassa Rodrigues Pereira
+- [Alexandre Eitel Ladari](https://github.com/Alexandre4553512164)
+- [Nicolai Aleksandr Zilse]
+- [Evellen Hadassa Rodrigues Pereira](https://github.com/Froppey)
 
 ---
 

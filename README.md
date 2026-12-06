@@ -269,7 +269,7 @@ O NiAne tem como propósito auxiliar usuários que desejam melhorar sua organiza
 
 Projeto desenvolvido por:
 
-- [Nicolas Henrique dos Santos de Lima](https://github.com/ArgussNik)
+- [Nicollas Henrique dos Santos de Lima](https://github.com/ArgussNik)
 - [Alexandre Eitel Ladari](https://github.com/Alexandre4553512164)
 - [Nicolai Aleksandr Zilse]
 - [Evellen Hadassa Rodrigues Pereira](https://github.com/Froppey)
